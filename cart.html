@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السلة</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="over.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>🛒 سلة المشتريات</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="products.html">المنتجات</a>
+            <a href="cart.html">🛒 السلة</a>
+        </nav>
+    </header>
+    <section>
+        <table border="5" width="100%">
+            <thead>
+                <tr>
+                    <th>المنتج</th>
+                    <th>السعر</th>
+                    <th>الكمية</th>
+                    <th>الإجمالي</th>
+                    <th>حذف</th>
+                </tr>
+            </thead>
+            <tbody id="cart-items"></tbody>
+        </table>
+        <h3>الإجمالي: <span id="total">0 ج.م</span></h3>
+
+
+        <h2>بيانات الشراء</h2>
+        <form id="checkout-form">
+            <label>الاسم</label>
+            <input type="text" id="cust-name" required><br>
+            <label>الهاتف</label>
+            <input type="text" id="cust-phone" required><br>
+            <label>العنوان</label>
+            <textarea id="cust-address" required></textarea><br>
+            <button class="btnn" type="submit">إتمام الشراء</button>
+        </form>
+    </section>
+    <footer>
+        <p>© 2025 متجر كاميرات المراقبة</p>
+    </footer>
+
+</body>
+
+</html>
